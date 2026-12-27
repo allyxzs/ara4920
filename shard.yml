@@ -1,0 +1,10 @@
+name: ara4920
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Space Organization Planner — Local space organization planner with goals, tasks, deadlines and on-device reminders (ARA 4920, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4920:
+    main: src/main.cr
